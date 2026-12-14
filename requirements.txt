@@ -1,0 +1,6 @@
+aiogram>=3.13,<4
+aiohttp>=3.9
+python-dotenv>=1.0
+qrcode[pil]>=7.4
+pillow>=10
+cairosvg>=2.7
